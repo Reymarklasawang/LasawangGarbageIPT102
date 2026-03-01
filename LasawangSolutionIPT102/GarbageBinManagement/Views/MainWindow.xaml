@@ -1,0 +1,11 @@
+﻿<Window x:Class="GarbageBinManagement.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Garbage Bin System"
+        Height="600" Width="1000">
+
+    <Grid Background="#F4F6F9">
+        <ContentControl Content="{Binding CurrentView}" />
+    </Grid>
+
+</Window>

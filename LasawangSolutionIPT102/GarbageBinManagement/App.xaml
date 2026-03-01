@@ -1,0 +1,21 @@
+﻿<Application x:Class="GarbageBinManagement.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:GarbageBinManagement.ViewModels"
+             xmlns:views="clr-namespace:GarbageBinManagement.Views">
+
+    <Application.Resources>
+
+        <!-- HOME VIEW -->
+        <DataTemplate DataType="{x:Type vm:HomeGarbageViewModel}">
+            <views:HomeGarbageView/>
+        </DataTemplate>
+
+        <!-- ADD VIEW -->
+        <DataTemplate DataType="{x:Type vm:AddGarbageViewModel}">
+            <views:AddGarbageView/>
+        </DataTemplate>
+
+    </Application.Resources>
+
+</Application>
